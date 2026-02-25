@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub 소개 | My Project</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --text-color: #c9d1d9;
+            --accent-color: #238636;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+        }
+
+        h1 { color: #ffffff; margin-bottom: 0.5rem; }
+        p.subtitle { color: #8b949e; font-size: 1.1rem; }
+
+        main {
+            max-width: 800px;
+            width: 90%;
+            padding: 2rem 0;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            color: #58a6ff;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .card h3 { margin-top: 0; color: #ffffff; }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 1rem;
+        }
+
+        .btn:hover { background-color: #2ea043; }
+
+        footer {
+            margin-top: auto;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to GitHub World</h1>
+        <p class="subtitle">세상을 변화시키는 코드가 시작되는 곳</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>GitHub이란?</h2>
+            <p>
+                GitHub은 분산 버전 관리 시스템인 <strong>Git</strong>을 기반으로 한 세계 최대의 소스 코드 호스팅 플랫폼입니다. 
+                단순히 코드를 저장하는 곳을 넘어, 전 세계 개발자들이 협업하고 오픈소스 프로젝트를 발전시키는 거대한 커뮤니티입니다.
+            </p>
+        </section>
+
+        <section>
+            <h2>주요 기능</h2>
+            <div class="features">
+                <div class="card">
+                    <h3>Version Control</h3>
+                    <p>코드의 모든 변경 이력을 기록하고, 언제든 원하는 시점으로 되돌릴 수 있습니다.</p>
+                </div>
+                <div class="card">
+                    <h3>Collaboration</h3>
+                    <p>Pull Request와 Code Review를 통해 팀원들과 효율적으로 소통하며 코드를 개선합니다.</p>
+                </div>
+                <div class="card">
+                    <h3>Actions & CI/CD</h3>
+                    <p>빌드, 테스트, 배포를 자동화하여 개발 생산성을 극대화합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="text-align: center;">
+            <h2>지금 시작해보세요</h2>
+            <p>당신의 소중한 프로젝트를 <code>my-project</code> 저장소에 기록하세요.</p>
+            <a href="https://github.com" class="btn" target="_blank">GitHub 공식 사이트 방문</a>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 my-project. Designed with passion.
+    </footer>
+
+</body>
+</html>
